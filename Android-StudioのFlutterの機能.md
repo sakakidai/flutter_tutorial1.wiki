@@ -71,6 +71,10 @@ class作成のショートカットが用意されている。
 
 ![スクリーンショット 2022-03-26 15 53 14](https://user-images.githubusercontent.com/49969297/160228601-fad3a88e-14f3-425e-8b2c-a428662de424.png)
 
+* Flutter commands(Pub getなど)
+
+![スクリーンショット 2022-03-27 9 54 58](https://user-images.githubusercontent.com/49969297/160261982-1008eb0a-2ffb-4061-b65b-8c803393c83e.png)
+
 
 
 
